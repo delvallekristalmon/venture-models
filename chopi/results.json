@@ -1,0 +1,254 @@
+{
+  "generated": "model run",
+  "assumptions": {
+    "margin": 0.4,
+    "salesSigma": 0.8,
+    "hourValue": null,
+    "complianceHours0": 6,
+    "contador0": 150,
+    "risk0": 100,
+    "beta0": 0.3,
+    "localUplift0": 0.03,
+    "complianceHours1": 1,
+    "contador1": 0,
+    "risk1": 30,
+    "beta1": 0.7,
+    "onlineUplift": 0.1,
+    "exportPremium": 2,
+    "exportShare": 0.25,
+    "channelFees": 0.08,
+    "chopiFee": 0.1,
+    "shipCost": 0.2,
+    "networkN": 2000
+  },
+  "types": [
+    {
+      "name": "handicrafts & textiles",
+      "share": 0.12,
+      "fit": 0.9
+    },
+    {
+      "name": "coffee & packaged food",
+      "share": 0.08,
+      "fit": 0.7
+    },
+    {
+      "name": "other goods (local only)",
+      "share": 0.8,
+      "fit": 0
+    }
+  ],
+  "verified": {
+    "TAX_RATE": 0.05,
+    "CEILING_YEAR": 465381.25,
+    "SELF_EMPLOYED_INCOME": 2877.4
+  },
+  "base": {
+    "n": 19893,
+    "overCeiling": 107,
+    "byType": {
+      "handicrafts & textiles": {
+        "n": 2520,
+        "pos0": 0,
+        "pos1": 2377,
+        "share0": 0,
+        "share1": 0.9432539682539682
+      },
+      "coffee & packaged food": {
+        "n": 1571,
+        "pos0": 0,
+        "pos1": 1314,
+        "share0": 0,
+        "share1": 0.8364099299809039
+      },
+      "other goods (local only)": {
+        "n": 15802,
+        "pos0": 0,
+        "pos1": 600,
+        "share0": 0,
+        "share1": 0.03796987723073029
+      }
+    },
+    "perceivedPositive0": 0,
+    "perceivedPositive1": 0.21570401648821194,
+    "actualPositive0": 0.0011561855929221334,
+    "actualPositive1": 0.28502488312471724,
+    "mean": {
+      "without": {
+        "tax": 347.09403454053324,
+        "compliance": 233.3829588114102,
+        "dProfit": 82.27983727554012
+      },
+      "with": {
+        "tax": 407.54675197486006,
+        "compliance": 13.897159801901683,
+        "dProfit": 442.49652323689526
+      }
+    }
+  },
+  "exportFitBase": 0.9022243950134441,
+  "typical": {
+    "monthlySales": 5223.553098189597,
+    "without": {
+      "beliefBenefit": 18.804791153482547,
+      "tax": -261.1776549094799,
+      "compliance": -212.68263717827517,
+      "risk": -100,
+      "net": -555.0555009342725
+    },
+    "with": {
+      "beliefBenefit": 750.0766557169542,
+      "tax": -399.135471127948,
+      "compliance": -10.447106196379195,
+      "risk": -30,
+      "net": 310.494078392627
+    }
+  },
+  "sensitivity": [
+    {
+      "key": "exportPremium",
+      "label": "Export price vs local",
+      "lo": 1.4,
+      "hi": 3,
+      "atLo": 0.08054787635084192,
+      "atHi": 0.23812515707464188
+    },
+    {
+      "key": "exportShare",
+      "label": "Export volume (share of units)",
+      "lo": 0.1,
+      "hi": 0.4,
+      "atLo": 0.08959537572254335,
+      "atHi": 0.23661724051269162
+    },
+    {
+      "key": "beta1",
+      "label": "Trust with peer proof (beta)",
+      "lo": 0.45,
+      "hi": 0.9,
+      "atLo": 0.08959537572254335,
+      "atHi": 0.2617491832118623
+    },
+    {
+      "key": "onlineUplift",
+      "label": "Domestic online uplift",
+      "lo": 0.03,
+      "hi": 0.2,
+      "atLo": 0.1872329731088213,
+      "atHi": 0.27783362653933147
+    },
+    {
+      "key": "chopiFee",
+      "label": "Chopi fee",
+      "lo": 0.2,
+      "hi": 0.05,
+      "atLo": 0.1340789143000754,
+      "atHi": 0.24189494847951748
+    },
+    {
+      "key": "shipCost",
+      "label": "Shipping per unit",
+      "lo": 0.35,
+      "hi": 0.1,
+      "atLo": 0.18685599396833374,
+      "atHi": 0.22794672028147775
+    },
+    {
+      "key": "risk1",
+      "label": "Perceived risk with Chopi (Q)",
+      "lo": 80,
+      "hi": 0,
+      "atLo": 0.18384016084443328,
+      "atHi": 0.24001005277707968
+    },
+    {
+      "key": "complianceHours1",
+      "label": "Compliance hours with Chopi",
+      "lo": 3,
+      "hi": 0.5,
+      "atLo": 0.20658456898718272,
+      "atHi": 0.22116109575270168
+    },
+    {
+      "key": "margin",
+      "label": "Seller gross margin",
+      "lo": 0.3,
+      "hi": 0.5,
+      "atLo": 0.1701613928072182,
+      "atHi": 0.2639358637103846
+    }
+  ],
+  "levers": [
+    {
+      "label": "Compliance automated",
+      "share": 0,
+      "actual": 0.003769791404875597
+    },
+    {
+      "label": "+ Guided risk",
+      "share": 0.00012565971349585322,
+      "actual": 0.008042221663734606
+    },
+    {
+      "label": "+ Store & marketing",
+      "share": 0.0020105554159336515,
+      "actual": 0.10077909022367429
+    },
+    {
+      "label": "+ Export channel",
+      "share": 0.019225936164865544,
+      "actual": 0.28763508419200806
+    },
+    {
+      "label": "+ Peer proof (trust)",
+      "share": 0.21739130434782608,
+      "actual": 0.28763508419200806
+    }
+  ],
+  "network": [
+    {
+      "N": 50,
+      "share": 0.07866298064840412,
+      "exportFitShare": 0.3083832335329341,
+      "capture": 0.3876275643042054
+    },
+    {
+      "N": 200,
+      "share": 0.1791907514450867,
+      "exportFitShare": 0.8013972055888223,
+      "capture": 0.6938137821521027
+    },
+    {
+      "N": 1000,
+      "share": 0.21299321437547122,
+      "exportFitShare": 0.9231536926147704,
+      "capture": 0.8630693606237085
+    },
+    {
+      "N": 5000,
+      "share": 0.22266901231465192,
+      "exportFitShare": 0.9520958083832335,
+      "capture": 0.9387627564304205
+    },
+    {
+      "N": 20000,
+      "share": 0.22505654687107313,
+      "exportFitShare": 0.9590818363273453,
+      "capture": 0.9693813782152103
+    }
+  ],
+  "scenarios": {
+    "pessimistic": {
+      "all": 0.0005026388539834129,
+      "exportFit": 0.0012055455093429777,
+      "localOnly": 0.00031751071598666456,
+      "without": 0
+    },
+    "optimistic": {
+      "all": 0.4148027142498115,
+      "exportFit": 1,
+      "localOnly": 0.2606762978250516,
+      "without": 0
+    }
+  }
+}
