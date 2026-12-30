@@ -1,0 +1,12 @@
+{
+  "name": "venture-models",
+  "version": "0.1.0",
+  "description": "Models behind iluu (decision memory) and Chopi (formalization incentives for informal sellers).",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "iluu": "node iluu/prototype/eval.mjs",
+    "chopi": "node chopi/model.mjs"
+  }
+}
